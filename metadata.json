@@ -1,0 +1,4 @@
+{
+  "name": "Task Progress Coach",
+  "description": "A Chrome Extension MVP that schedules tasks and uses TTS and Notifications to coach users when it's time to start."
+}

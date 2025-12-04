@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Task Voice Coach",
+  "version": "0.1.0",
+  "description": "時間になったら通知と音声で声かけしてくれるタスクコーチ拡張機能。",
+  "permissions": [
+    "alarms",
+    "notifications",
+    "tts",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Task Voice Coach"
+  }
+}
